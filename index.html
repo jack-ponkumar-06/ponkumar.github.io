@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ponkumar | Software Developer &amp; Explorer</title>
+  <meta name="description" content="Personal portfolio of Ponkumar — Software Developer at Zoho. Developer by profession, explorer by passion." />
+  <meta name="theme-color" content="#08090D" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Ponkumar | Software Developer &amp; Explorer" />
+  <meta property="og:description" content="Developer by Profession. Explorer by Passion." />
+  <meta property="og:image" content="assets/images/profile.jpg" />
+
+  <!-- Favicon placeholder: replace assets/icons/favicon.svg with your own -->
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+  <canvas id="particles" aria-hidden="true"></canvas>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="nav" id="nav">
+    <a href="#home" class="nav__logo" aria-label="Home">P<span>.</span></a>
+    <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navMenu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav>
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#journey">Journey</a></li>
+        <li><a href="#professional">Career</a></li>
+        <li><a href="#beyond">Interests</a></li>
+        <li><a href="#travel">Travel</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ 1. HERO ============ -->
+    <section class="hero" id="home">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <p class="eyebrow reveal">Namaste 🙏 — I'm</p>
+          <h1 class="hero__name split" data-split>Ponkumar</h1>
+          <h2 class="hero__headline reveal">Developer by Profession. <span class="grad">Explorer by Passion.</span></h2>
+          <p class="hero__sub reveal">Building software, exploring places and enjoying every moment of life.</p>
+          <div class="hero__cta reveal">
+            <a href="#journey" class="btn btn--primary">Explore My Journey</a>
+            <a href="#beyond" class="btn btn--ghost">My Interests</a>
+          </div>
+        </div>
+        <div class="hero__photo reveal">
+          <div class="photo-frame">
+            <!-- Replace assets/images/profile.jpg with your photo -->
+            <img src="assets/images/profile.jpg" data-fallback="assets/images/profile.svg" alt="Portrait of Ponkumar" width="170" height="500" fetchpriority="high" />
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="Scroll down"><span></span></a>
+    </section>
+
+    <!-- ============ 2. ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container narrow">
+        <p class="eyebrow reveal">About Me</p>
+        <h2 class="title reveal">A little about <span class="grad">my story</span></h2>
+        <div class="glass about reveal">
+          <p>Born on 26 May 2000, I believe life is about learning, exploring and enjoying every journey. From my school days to engineering and my professional journey at Zoho, every experience has shaped who I am today. I enjoy technology, travelling, sports, automobiles and discovering new experiences.</p>
+          <ul class="chips">
+            <li>🎂 <span id="age">25</span> years young</li>
+            <li>🙏 Muruga Bhakthan</li>
+            <li>✨ Simple</li>
+            <li>🔥 Enthusiastic</li>
+            <li>🧭 Adventurous</li>
+            <li>🔍 Curious</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3. JOURNEY TIMELINE ============ -->
+    <section class="section" id="journey">
+      <div class="container">
+        <p class="eyebrow reveal center">My Journey</p>
+        <h2 class="title reveal center">From classrooms to <span class="grad">code</span></h2>
+        <ol class="timeline" id="timeline">
+          <li class="tl-item reveal">
+            <span class="tl-dot"></span>
+            <div class="glass tl-card">
+              <span class="tl-tag">1st – 10th Standard</span>
+              <h3>St. Joseph High School</h3>
+              <p>Where the foundation was laid — school days of learning, friendships and curiosity.</p>
+            </div>
+          </li>
+          <li class="tl-item reveal">
+            <span class="tl-dot"></span>
+            <div class="glass tl-card">
+              <span class="tl-tag">11th – 12th Standard</span>
+              <h3>Punitha Arulapper Higher Secondary School</h3>
+              <p>Higher secondary years that opened the door to engineering.</p>
+            </div>
+          </li>
+          <li class="tl-item reveal">
+            <span class="tl-dot"></span>
+            <div class="glass tl-card">
+              <span class="tl-tag">Engineering</span>
+              <h3>B.E. — Government College of Engineering, Bargur</h3>
+              <p>Four years of engineering that shaped my way of thinking and problem solving.</p>
+            </div>
+          </li>
+          <li class="tl-item reveal">
+            <span class="tl-dot tl-dot--now"></span>
+            <div class="glass tl-card">
+              <span class="tl-tag">Present · 5 years</span>
+              <h3>Software Developer — Zoho</h3>
+              <p>Building software as a professional and growing every day.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ 4. PROFESSIONAL ============ -->
+    <section class="section" id="professional">
+      <div class="container narrow">
+        <p class="eyebrow reveal center">Professional Life</p>
+        <h2 class="title reveal center">Software <span class="grad">Engineering</span></h2>
+        <article class="glass profile-card reveal">
+          <div class="profile-card__head">
+            <div class="avatar" aria-hidden="true">💻</div>
+            <div>
+              <h3>Software Developer</h3>
+              <p class="muted">Zoho</p>
+            </div>
+            <div class="exp"><strong>5</strong><span>Years of experience</span></div>
+          </div>
+          <ul class="profile-card__list">
+            <li><b>Role</b> Software Developer at Zoho</li>
+            <li><b>Background</b> B.E., Government College of Engineering, Bargur</li>
+            <li><b>Passion</b> Building software and solving problems</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ 5. BEYOND CODING ============ -->
+    <section class="section" id="beyond">
+      <div class="container">
+        <p class="eyebrow reveal center">Beyond Coding</p>
+        <h2 class="title reveal center">What keeps me <span class="grad">going</span></h2>
+        <div class="cards">
+          <!-- Replace each image in assets/images/hobbies/ (cricket.jpg, etc.) -->
+          <article class="card reveal"><img loading="lazy" src="assets/images/hobbies/travel.jpg" data-fallback="assets/images/hobbies/travel.svg" alt="Travelling" width="800" height="600" /><div class="card__body"><span class="card__icon">✈️</span><h3>Travelling</h3><p>Love exploring new cities, places, cultures and experiences.</p></div></article>
+          <article class="card reveal"><img loading="lazy" src="assets/images/hobbies/cricket.jpg" data-fallback="assets/images/hobbies/cricket.svg" alt="Cricket" width="800" height="600" /><div class="card__body"><span class="card__icon">🏏</span><h3>Cricket</h3><p>Passion for watching and playing cricket.</p></div></article>
+          <article class="card reveal"><img loading="lazy" src="assets/images/hobbies/badminton.jpg" data-fallback="assets/images/hobbies/badminton.svg" alt="Badminton" width="800" height="600" /><div class="card__body"><span class="card__icon">🏸</span><h3>Badminton</h3><p>Enjoy playing badminton.</p></div></article>
+          <article class="card reveal"><img loading="lazy" src="assets/images/hobbies/bikes.jpg" data-fallback="assets/images/hobbies/bikes.svg" alt="Bikes" width="800" height="600" /><div class="card__body"><span class="card__icon">🏍️</span><h3>Bikes</h3><p>Motorcycle enthusiast and road trips.</p></div></article>
+          <article class="card reveal"><img loading="lazy" src="assets/images/hobbies/cars.jpg" data-fallback="assets/images/hobbies/cars.svg" alt="Cars" width="800" height="600" /><div class="card__body"><span class="card__icon">🚗</span><h3>Cars</h3><p>Automobile enthusiast.</p></div></article>
+          <article class="card reveal"><img loading="lazy" src="assets/images/hobbies/murugan.jpg" data-fallback="assets/images/hobbies/murugan.svg" alt="Lord Murugan" width="800" height="600" /><div class="card__body"><span class="card__icon">🙏</span><h3>Lord Murugan</h3><p>Devotion and spiritual connection.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 6. TRAVEL GALLERY ============ -->
+    <section class="section" id="travel">
+      <div class="container">
+        <p class="eyebrow reveal center">Travel Gallery</p>
+        <h2 class="title reveal center">Moments from the <span class="grad">road</span></h2>
+        <p class="lead reveal center">A few moments I've collected along the way.</p>
+        <div class="gallery">
+          <!-- Replace assets/images/travel-N.jpg with your photos; edit alt/caption text -->
+          <figure class="g-item g-item--wide reveal"><img loading="lazy" src="assets/images/travel-1.jpg" data-fallback="assets/images/travel-1.svg" alt="Group trek in the misty hills" width="800" height="600" style="object-position:center 62%" /><figcaption>Trek in the clouds</figcaption></figure>
+          <figure class="g-item reveal"><img loading="lazy" src="assets/images/travel-2.jpg" data-fallback="assets/images/travel-2.svg" alt="Sitting by a lake with green hills behind" width="800" height="600" style="object-position:center 60%" /><figcaption>Lakeside</figcaption></figure>
+          <figure class="g-item reveal"><img loading="lazy" src="assets/images/travel-3.jpg" data-fallback="assets/images/travel-3.svg" alt="On a motorcycle on a quiet village road" width="800" height="600" style="object-position:center 62%" /><figcaption>Rainy rides</figcaption></figure>
+          <figure class="g-item reveal"><img loading="lazy" src="assets/images/travel-4.jpg" data-fallback="assets/images/travel-4.svg" alt="Standing beside a mural under a spotlight" width="800" height="600" style="object-position:center 35%" /><figcaption>Night out</figcaption></figure>
+          <figure class="g-item reveal"><img loading="lazy" src="assets/images/travel-5.jpg" data-fallback="assets/images/travel-5.svg" alt="Badminton court, mid-stretch" width="800" height="600" style="object-position:center 62%" /><figcaption>Game time</figcaption></figure>
+          <figure class="g-item g-item--wide reveal"><img loading="lazy" src="assets/images/travel-6.jpg" data-fallback="assets/images/travel-6.svg" alt="Group photo on the steps of an ancient stone temple" width="800" height="600" style="object-position:center 55%" /><figcaption>Temple visit</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 7. QUOTE ============ -->
+    <section class="section quote-section" id="quote">
+      <div class="container narrow">
+        <blockquote class="quote reveal">
+          <span class="quote__mark" aria-hidden="true">“</span>
+          <p>Life is not just about reaching the destination. It's about enjoying every journey along the way.</p>
+        </blockquote>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ 8. FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <h3 class="footer__name">Ponkumar</h3>
+        <p class="muted">Software Developer</p>
+        <p class="muted">Born 26 May 2000</p>
+      </div>
+      <ul class="social">
+        <!-- Social profile links -->
+        <li><a href="https://www.instagram.com/pk_ponkumar/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        <li><a href="https://www.linkedin.com/in/pon-kumar-010785164/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="https://github.com/jack-ponkumar-06" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+      </ul>
+    </div>
+    <p class="copy">© <span id="year">2025</span> Ponkumar. All rights reserved.</p>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+  <script src="js/script.js"></script>
+</body>
+</html>
